@@ -4,7 +4,7 @@ const ENV = "prod";
 
 const BASE_URLS = {
   local: "http://192.168.1.2:3001/api/admin/v1",
-  prod: "https://demo-ecommerce-l26z.onrender.com//api/admin/v1",
+  prod: "https://demo-ecommerce-l26z.onrender.com/api/admin/v1",
 };
 
 const api = axios.create({
